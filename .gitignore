@@ -1,0 +1,34 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+
+# Editor-specific local settings
+.vscode/settings.json
+.idea/
+
+# Node.js dependencies
+node_modules/
+
+# Python-generated files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Test reports and generated artifacts
+test-results/
+playwright-report/
+allure-results/
+allure-report/
